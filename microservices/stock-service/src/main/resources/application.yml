@@ -1,0 +1,8 @@
+spring:
+  data:
+    mongodb:
+      username: rakesh
+      password: password
+      host: localhost
+      database: stocks_db
+      port: 27017

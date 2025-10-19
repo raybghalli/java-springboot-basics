@@ -1,0 +1,14 @@
+spring:
+  security:
+    oauth2:
+      client:
+        registration:
+          github:
+            clientId: Ov23liDqi1Q5iOJrlcUW
+            clientSecret: 2e1f8f239148b13f7b12c64d907b5699451a8de7
+          google:
+            clientId: YOUR_GOOGLE_CLIENT_ID
+            clientSecret: YOUR_GOOGLE_CLIENT_SECRET
+            scope:
+              - email
+              - profile

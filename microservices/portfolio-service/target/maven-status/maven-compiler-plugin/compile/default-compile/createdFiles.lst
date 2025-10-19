@@ -1,0 +1,6 @@
+com/cts/portfolioservice/Repository/PortfolioRepository.class
+com/cts/portfolioservice/PortfolioServiceApplication.class
+com/cts/portfolioservice/model/Portfolio.class
+com/cts/portfolioservice/service/PortfolioService.class
+com/cts/portfolioservice/api/PortfolioController.class
+com/cts/portfolioservice/model/Stock.class

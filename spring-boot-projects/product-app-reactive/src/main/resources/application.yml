@@ -1,0 +1,10 @@
+spring:
+  data:
+    mongodb:
+      username: rakesh
+      password: password
+      host: localhost
+      database: product_db
+      port: 27017
+
+

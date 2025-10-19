@@ -1,0 +1,14 @@
+spring:
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: skilldata-service
+              uri: http://localhost:8210
+              predicates:
+                - Path=/api/v1/skilldata/**
+            - id: portfolio-service
+              uri: lb://portfolio-service
+              predicates:
+                - Path=/portfolio/**

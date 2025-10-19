@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="47ce17eb-37ef-41b3-93e2-f35361766a08" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/api-gateway/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-gateway/src/main/java/com/cts/apigateway/ApiGatewayApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-gateway/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-gateway/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-gateway/src/test/java/com/cts/apigateway/ApiGatewayApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka-server/src/main/java/com/cts/eurekaserver/EurekaServerApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka-server/src/test/java/com/cts/eurekaserver/EurekaServerApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/microservices1.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/eureka-server/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/eureka-server/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/eureka-server/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/eureka-server/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/eureka-server/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/eureka-server/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/eureka-server/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/eureka-server/src/main/java/com/cts/eureka_server/EurekaServerApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/eureka-server/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/eureka-server/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/eureka-server/src/main/resources/application.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/eureka-server/src/test/java/com/cts/eureka_server/EurekaServerApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio-service/src/main/java/com/cts/portfolioservice/PortfolioServiceApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio-service/src/main/java/com/cts/portfolioservice/PortfolioServiceApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio-service/src/main/java/com/cts/portfolioservice/api/PortfolioController.java" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio-service/src/main/java/com/cts/portfolioservice/api/PortfolioController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio-service/src/main/java/com/cts/portfolioservice/client/StockServiceFeignClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio-service/src/main/java/com/cts/portfolioservice/client/StockServiceFeignClient.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio-service/src/main/java/com/cts/portfolioservice/service/PortfolioService.java" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio-service/src/main/java/com/cts/portfolioservice/service/PortfolioService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio-service/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio-service/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio-service/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio-service/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio-service/target/classes/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio-service/target/classes/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio-service/target/classes/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio-service/target/classes/com/cts/portfolioservice/PortfolioServiceApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio-service/target/classes/com/cts/portfolioservice/PortfolioServiceApplication.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio-service/target/classes/com/cts/portfolioservice/api/PortfolioController.class" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio-service/target/classes/com/cts/portfolioservice/api/PortfolioController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio-service/target/classes/com/cts/portfolioservice/client/StockServiceFeignClient.class" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio-service/target/classes/com/cts/portfolioservice/client/StockServiceFeignClient.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/portfolio-service/target/classes/com/cts/portfolioservice/service/PortfolioService.class" beforeDir="false" afterPath="$PROJECT_DIR$/portfolio-service/target/classes/com/cts/portfolioservice/service/PortfolioService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/stock-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/stock-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/stock-service/src/main/java/com/cts/stockservice/StockServiceApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/stock-service/src/main/java/com/cts/stockservice/StockServiceApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/stock-service/src/main/java/com/cts/stockservice/api/SocksController.java" beforeDir="false" afterPath="$PROJECT_DIR$/stock-service/src/main/java/com/cts/stockservice/api/SocksController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/stock-service/target/classes/com/cts/stockservice/api/SocksController.class" beforeDir="false" afterPath="$PROJECT_DIR$/stock-service/target/classes/com/cts/stockservice/api/SocksController.class" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="32adb4ovMG2iROVKLOlSvxBRNA0" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.ApiGatewayApplication.executor": "Run",
+    "Application.EurekaServerApplication.executor": "Run",
+    "Application.NotificationServiceApplication.executor": "Run",
+    "Application.PortfolioServiceApplication.executor": "Run",
+    "Application.StockServiceApplication.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/zadmin/CaseStudies/skill-scale-aggregator",
+    "settings.editor.selected.configurable": "reference.projectsettings.compiler.annotationProcessors"
+  }
+}]]></component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="47ce17eb-37ef-41b3-93e2-f35361766a08" name="Changes" comment="" />
+      <created>1757662685022</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757662685022</updated>
+    </task>
+    <servers />
+  </component>
+</project>
